@@ -3,11 +3,7 @@ import { useEffect } from "react";
 const DayQuote = () => {
     const [quote, setQuote] = useState(0);
 
-    useEffect(() => {
-  console.log('Component is geladen!');
-}, []); 
-
-    const quotes = [
+        const quotes = [
   'Zondag: Rust is ook productiviteit.',
   'Maandag: Een nieuwe week, een nieuwe kans.',
   'Dinsdag: Kleine stappen leiden tot grote resultaten.',
@@ -16,6 +12,15 @@ const DayQuote = () => {
   'Vrijdag: Het weekend is bijna in zicht!',
   'Zaterdag: Geniet van je vrije tijd.',
 ];
+
+
+    useEffect(() => {
+ let day = new Date().getDate()
+
+ //maak een variabel getQuotes. 
+ // Roep de array op en tussen de [] van de array plaats je day
+}, []); 
+
 
     return ();
 }
