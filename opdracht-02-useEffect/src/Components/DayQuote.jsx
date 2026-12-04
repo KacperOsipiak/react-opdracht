@@ -18,7 +18,9 @@ const DayQuote = () => {
  let day = new Date().getDate()
 
  //maak een variabel getQuotes. 
+ let quotes = getQuotes;
  // Roep de array op en tussen de [] van de array plaats je day
+ 
 }, []); 
 
 
