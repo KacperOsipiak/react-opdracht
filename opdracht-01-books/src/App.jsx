@@ -1,21 +1,22 @@
-import "./App.css";
-import "./components/BookList.jsx";
-import BookList from "./components/BookList.jsx";
-import Header from "./components/header.jsx";
-import "./components/Layout.jsx";
-import Layout from "./components/Layout.jsx";
+
+import { BrowserRouter, Route, Routes } from 'react-router';
+import Navigation from './pages/Navigation';
+import Home from './pages/Home';
+import About from './pages/About';
+import NoPage from './pages/NoPage';
+import './App.css'
 
 function App() {
   return (
-    <>
-      <h1>Opdracht 1 - Books</h1>
-
-      <Layout>
-        <Header />
-
-        <BookList />
-      </Layout>
-    </>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Navigation />}>
+          <Route index element={<Home />} />
+          <Route path="about" element={<About />} />
+          <Route path="*" element={<NoPage />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
   );
 }
 
